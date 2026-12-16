@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI Agent Solutions for Meta Ad Budgets | AdsOnTheGo</title>
+    <meta
+      name="description"
+      content="AdsOnTheGo builds AI agent solutions for ad budgets. Try the free Meta ads budget planner demo, or ask for a custom AI agent."
+    />
+    <link rel="canonical" href="https://adsonthego.vercel.app/" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta property="og:site_name" content="AdsOnTheGo" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Agent Solutions for Meta Ad Budgets | AdsOnTheGo" />
+    <meta
+      property="og:description"
+      content="AdsOnTheGo builds AI agent solutions for ad budgets. Try the free Meta ads budget planner demo, or ask for a custom AI agent."
+    />
+    <meta property="og:url" content="https://adsonthego.vercel.app/" />
+    <meta property="og:image" content="https://adsonthego.vercel.app/assets/img/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://adsonthego.vercel.app/#org",
+            "name": "AdsOnTheGo",
+            "url": "https://adsonthego.vercel.app/",
+            "logo": "https://adsonthego.vercel.app/assets/img/icon-512.png",
+            "email": "Mr.dark2216@gmail.com",
+            "telephone": "+917358512873",
+            "founder": {
+              "@type": "Person",
+              "name": "Anbumathi Chezhian",
+              "url": "https://v0-anbumathi-chezhian-2203.vercel.app/"
+            },
+            "description": "AI agent solutions for ad budgets: a free Meta ads budget planner demo and custom AI agents built on request."
+          },
+          {
+            "@type": "WebApplication",
+            "name": "AdsOnTheGo",
+            "url": "https://adsonthego.vercel.app/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+            "publisher": { "@id": "https://adsonthego.vercel.app/#org" },
+            "description": "AdsOnTheGo builds AI agent solutions for ad budgets. Try the free Meta ads budget planner demo, or ask for a custom AI agent."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What are AI agent solutions for ad budgets?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An AI agent reads your campaign reports and creatives, applies your rules, and recommends where to spend, with reasons. AdsOnTheGo builds custom agents on request. This free demo uses fixed budget rules, with an optional AI-written explanation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should I split my Meta ads budget?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Compare cost per result only between ads with the same goal, fund those with enough results inside your limits, and test the rest before spending more."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is the AdsOnTheGo budget planner free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The demo is free and needs no sign-up. Custom versions are built on request."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my Facebook or Instagram ad data uploaded?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Your CSV or Excel report is read in your browser. Only the optional AI explanation sends numbers, without ad names."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which file do I need from Ads Manager?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Export the table at ad level as CSV or Excel, including ad name, amount spent and results."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it guarantee better results?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. It estimates from past results. Costs can change as spend rises."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <script src="/assets/js/errors.js"></script>
+  </head>
+  <body>
+    <div id="loader" class="screen" aria-label="Loading"><i></i></div>
+    <noscript
+      ><style>
+        #loader {
+          display: none;
+        }
+      </style></noscript
+    ><canvas id="bg" aria-hidden="true"></canvas>
+    <nav aria-label="Main">
+      <a class="brand" href="/">AdsOnTheGo</a><a href="/" aria-current="page">Home</a
+      ><a href="/solutions">Solutions</a><a href="/security">Security</a><a href="/terms">Terms</a
+      ><a href="/privacy">Privacy</a>
+    </nav>
+    <main>
+      <header class="hero">
+        <div class="copy">
+          <p class="tag">AdsOnTheGo · AI agent solutions · Demo</p>
+          <h1>Put your next ad rupee where the results are.</h1>
+          <p class="m">
+            Upload your Meta Ads export. Get a budget split you can explain, and see which ads still need
+            testing. This free demo needs no sign-up. We build <b>AI agent solutions</b> for ad budgets. This
+            demo plans with clear rules and can add an AI explanation; a custom agent can also read your
+            reports and creatives.
+          </p>
+          <p class="row">
+            <a class="btn solid" href="#start">Try the demo</a
+            ><a class="btn" href="#custom">Get a custom version</a>
+          </p>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="flow" aria-hidden="true"></canvas>
+          <div class="source" id="source">₹10,000<small>next budget</small></div>
+          <figure class="tile t1" data-share="0.6">
+            <svg viewBox="0 0 120 90" aria-hidden="true">
+              <rect width="120" height="90" fill="#0f3a44" />
+              <circle cx="86" cy="30" r="22" fill="#ff8a6b" />
+              <path d="M0 90 38 42 62 68 82 52 120 90Z" fill="#22b8cf" />
+            </svg>
+            <figcaption><b>Festive video</b><span>Fund 60%</span></figcaption>
+          </figure>
+          <figure class="tile t2" data-share="0.4">
+            <svg viewBox="0 0 120 90" aria-hidden="true">
+              <rect width="120" height="90" fill="#123d46" />
+              <rect x="38" y="20" width="44" height="58" rx="10" fill="#5fe0b7" />
+              <rect x="47" y="9" width="26" height="14" rx="4" fill="#eafff8" />
+              <circle cx="60" cy="50" r="11" fill="#123d46" />
+            </svg>
+            <figcaption><b>Offer still</b><span>Fund 40%</span></figcaption>
+          </figure>
+          <figure class="tile t3" data-share="0">
+            <svg viewBox="0 0 120 90" aria-hidden="true">
+              <rect width="120" height="90" fill="#46202f" />
+              <circle cx="60" cy="36" r="17" fill="#ffd0c2" />
+              <path d="M24 90c4-30 68-30 72 0Z" fill="#ff8a6b" />
+            </svg>
+            <figcaption><b>Founder story</b><span>Stop: too many returns</span></figcaption>
+          </figure>
+          <p class="note">Illustration with sample numbers</p>
+        </div>
+      </header>
+      <section class="how">
+        <article class="g reveal">
+          <i>1</i>
+          <h3>Upload your report</h3>
+          <p class="m">Export your ads as CSV or Excel. The file stays on your device.</p>
+        </article>
+        <article class="g reveal">
+          <i>2</i>
+          <h3>Set your rules</h3>
+          <p class="m">Enter a budget, a maximum cost and anything you want to protect.</p>
+        </article>
+        <article class="g reveal">
+          <i>3</i>
+          <h3>Get a clear plan</h3>
+          <p class="m">See what to fund, test or stop, with the reason for each.</p>
+        </article>
+      </section>
+      <section class="g reveal" id="start">
+        <h2>1. Add your report</h2>
+        <p class="m">
+          In Ads Manager, export the table at ad level as CSV or Excel. Your file is read on this device and
+          is not uploaded.
+        </p>
+        <div class="row">
+          <label class="btn">Choose file<input id="file" type="file" accept=".csv,.xlsx" hidden /></label
+          ><button id="sample">Try sample data</button>
+        </div>
+        <p id="msg" role="status"></p>
+      </section>
+      <section class="g" id="setup" hidden>
+        <h2>2. Set your rules</h2>
+        <div class="grid">
+          <label>Ad name column<select id="name"></select></label
+          ><label>Ad set column<select id="group"></select></label
+          ><label>Amount spent column<select id="spend"></select></label
+          ><label>Results column<select id="results"></select></label>
+          <label id="typeWrap" hidden>Result type to compare<select id="type"></select></label>
+          <label>Next budget<input id="budget" type="number" min="1" step="any" /></label
+          ><label
+            >Maximum cost per result (optional)<input id="maxCpr" type="number" min="0" step="any"
+          /></label>
+          <label
+            >Results needed to judge an ad<input id="minResults" type="number" min="1" value="10" /></label
+          ><label
+            >Largest share for one ad (%)<input id="maxShare" type="number" min="1" max="100" value="60"
+          /></label>
+          <label
+            >Spend at most this many times past spend<input
+              id="growth"
+              type="number"
+              min="0.1"
+              step="0.1"
+              value="1.5"
+          /></label>
+          <label>Metric to protect (optional)<select id="guard"></select></label
+          ><label
+            >It must be<select id="op">
+              <option value="<=">at most</option>
+              <option value=">=">at least</option>
+            </select></label
+          ><label>Limit<input id="limit" type="number" step="any" /></label>
+        </div>
+        <p class="m">Enter a budget for a period about as long as the one your report covers.</p>
+        <button class="btn" id="run">Show my plan</button>
+      </section>
+      <section class="g" id="out" hidden>
+        <h2>3. Your plan</h2>
+        <div class="bar" id="bar"></div>
+        <p id="summary"></p>
+        <div id="cards"></div>
+        <div class="row">
+          <button id="download">Download plan</button><button id="explain" hidden>Explain with AI</button>
+        </div>
+        <p class="m" id="consent" hidden>
+          AI explanation sends only the numbers, with ads labelled A, B, C, to Google Gemini. Names are not
+          sent.
+        </p>
+        <p id="ai"></p>
+        <p class="m">
+          These are estimates from past results, not a guarantee. Check them before you change spend.
+        </p>
+      </section>
+      <section class="g reveal" id="faq">
+        <h2>Meta ads budget questions</h2>
+        <details>
+          <summary>What are AI agent solutions for ad budgets?</summary>
+          <p class="m">
+            An AI agent reads your campaign reports and creatives, applies your rules, and recommends where to
+            spend, with reasons. AdsOnTheGo builds custom agents on request. This free demo uses fixed budget
+            rules, with an optional AI-written explanation.
+          </p>
+        </details>
+        <details>
+          <summary>How should I split my Meta ads budget?</summary>
+          <p class="m">
+            Compare cost per result only between ads with the same goal, fund those with enough results inside
+            your limits, and test the rest before spending more.
+          </p>
+        </details>
+        <details>
+          <summary>Is the AdsOnTheGo budget planner free?</summary>
+          <p class="m">Yes. The demo is free and needs no sign-up. Custom versions are built on request.</p>
+        </details>
+        <details>
+          <summary>Is my Facebook or Instagram ad data uploaded?</summary>
+          <p class="m">
+            No. Your CSV or Excel report is read in your browser. Only the optional AI explanation sends
+            numbers, without ad names.
+          </p>
+        </details>
+        <details>
+          <summary>Which file do I need from Ads Manager?</summary>
+          <p class="m">
+            Export the table at ad level as CSV or Excel, including ad name, amount spent and results.
+          </p>
+        </details>
+        <details>
+          <summary>Does it guarantee better results?</summary>
+          <p class="m">No. It estimates from past results. Costs can change as spend rises.</p>
+        </details>
+      </section>
+      <section class="g reveal" id="custom">
+        <h2>Want this built around your business?</h2>
+        <p>
+          This demo uses general rules. A custom version can use your own targets, margins, limits and
+          reports.
+        </p>
+        <p class="m">Tell me what you sell, where you advertise and what you want to decide.</p>
+        <p class="row">
+          <a class="btn main" href="mailto:Mr.dark2216@gmail.com?subject=Custom%20AdsOnTheGo%20tool"
+            >Email me about a custom version</a
+          ><a
+            class="btn"
+            href="https://wa.me/917358512873?text=Hi%20AdsOnTheGo%2C%20I%20want%20a%20custom%20version"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp me</a
+          ><a class="btn" href="tel:+917358512873">Call +91 73585 12873</a>
+        </p>
+      </section>
+      <section class="g reveal founder" id="founder">
+        <div class="mono" aria-hidden="true">AC</div>
+        <div>
+          <h2>Meet the founder</h2>
+          <p><b>Anbumathi Chezhian</b>, Electronics and IoT developer</p>
+          <p>
+            I build connected systems from sensor to cloud, and I started AdsOnTheGo to make ad budget
+            decisions easier to explain.
+          </p>
+          <p class="m">ESP32 · Arduino · PCB design · Python · C/C++</p>
+          <p class="row">
+            <a
+              class="btn"
+              href="https://v0-anbumathi-chezhian-2203.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >View portfolio</a
+            ><a class="btn" href="https://github.com/anbu2203" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+      </section>
+      <footer class="m">
+        <p>
+          <a href="/">Home</a><a href="/solutions">Solutions</a><a href="/security">Security</a
+          ><a href="/terms">Terms</a><a href="/privacy">Privacy</a>
+        </p>
+        <p>
+          Contact: <a href="mailto:Mr.dark2216@gmail.com">Mr.dark2216@gmail.com</a> ·
+          <a href="tel:+917358512873">+91 73585 12873</a>
+        </p>
+        <p>© 2026 AdsOnTheGo. All rights reserved.</p>
+        <p>
+          Meta is a trademark of Meta Platforms, Inc. AdsOnTheGo is not affiliated with or endorsed by Meta.
+        </p>
+      </footer>
+    </main>
+    <script src="/assets/js/engine.js"></script>
+    <script src="/assets/js/app.js"></script>
+    <script src="/assets/js/fx.js"></script>
+    <script src="/assets/js/bg.js"></script>
+    <script src="/assets/js/features.js"></script>
+    <script src="/assets/js/liquid.js"></script>
+    <script src="/assets/js/loader.js"></script>
+  </body>
+</html>

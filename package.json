@@ -1,0 +1,10 @@
+{
+  "name": "adsonthego",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node tests/engine.test.cjs",
+    "dev": "npx serve@14.2.4 public"
+  }
+}
