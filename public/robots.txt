@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://adsonthego.vercel.app/sitemap.xml
+Sitemap: https://adsonthego-ai-agent-hackerrank.vercel.app/sitemap.xml
